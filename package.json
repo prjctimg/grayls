@@ -39,6 +39,12 @@
         "scopeName": "source.gray",
         "path": "./syntaxes/gray.tmLanguage.json"
       }
+    ],
+    "snippets": [
+      {
+        "language": "gray",
+        "path": "./snippets/gray.json"
+      }
     ]
   },
   "scripts": {
